@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dessert Clicker</string>
+    <string name="dessert_sold">Desserts Sold</string>
+    <string name="total_revenue">Total Revenue</string>
+    <string name="share">Share</string>
+    <string name="share_text">I sold %1$d desserts and earned $%2$d with Dessert Clicker!</string>
+    <string name="sharing_not_available">Sharing is not available</string>
+</resources>

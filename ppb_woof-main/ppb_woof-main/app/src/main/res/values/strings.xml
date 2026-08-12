@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Woof</string>
+    <string name="app_name_title">Woof</string>
+
+    <!-- Nama-nama anjing -->
+    <string name="dog_name_1">Koda</string>
+    <string name="dog_name_2">Lola</string>
+    <string name="dog_name_3">Pablo</string>
+    <string name="dog_name_4">Frankie</string>
+    <string name="dog_name_5">Nox</string>
+    <string name="dog_name_6">Faye</string>
+    <string name="dog_name_7">Bella</string>
+    <string name="dog_name_8">Moana</string>
+    <string name="dog_name_9">Leroy</string>
+
+    <!-- Deskripsi anjing -->
+    <string name="dog_description_1">Suka bermain bola dan tidur di bawah sinar matahari.</string>
+    <string name="dog_description_2">Anjing manja yang suka dielus dan mengejar burung.</string>
+    <string name="dog_description_3">Penuh energi dan suka bermain di taman.</string>
+    <string name="dog_description_4">Tenang, suka meringkuk di sofa sepanjang hari.</string>
+    <string name="dog_description_5">Suka teka-teki dan mainan yang menantang.</string>
+    <string name="dog_description_6">Lembut dan penyayang terhadap semua orang.</string>
+    <string name="dog_description_7">Ceria dan suka bermain air.</string>
+    <string name="dog_description_8">Suka menggonggong di pagi hari seperti menyanyi.</string>
+    <string name="dog_description_9">Selalu lapar dan suka camilan.</string>
+
+    <!-- UI string lainnya -->
+    <string name="expand_button_content_description">Lihat detail</string>
+    <string name="years_old">%1$d tahun</string>
+    <string name="about">Tentang</string>
+</resources>
